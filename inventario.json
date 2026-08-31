@@ -1,0 +1,22 @@
+[
+    {
+        "nombre": "Poción Vida",
+        "precio": 25.0,
+        "stock": 8
+    },
+    {
+        "nombre": "Espada de Hierro",
+        "precio": 150.0,
+        "stock": 3
+    },
+    {
+        "nombre": "Escudo de Roble",
+        "precio": 80.0,
+        "stock": 5
+    },
+    {
+        "nombre": "Elixir Mágico",
+        "precio": 50.0,
+        "stock": 8
+    }
+]
